@@ -1,0 +1,17 @@
+{
+  "name": "dgt-ai-ethics-disclosure-policy",
+  "displayName": "Xây dựng Quy chế gắn nhãn nội dung AI và quản trị sử dụng AI doanh nghiệp",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/dgt-ai-ethics-disclosure-policy",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Xây dựng Quy chế gắn nhãn nội dung AI và quản trị sử dụng AI doanh nghiệp - Quy chế quản trị sử dụng Trí tuệ nhân tạo (AI Governance Policy) trong doanh | AI Skill Luật Số & Dữ liệu",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill dgt-ai-ethics-disclosure-policy cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho dgt-ai-ethics-disclosure-policy"
+  ]
+}
